@@ -1,0 +1,7 @@
+<form action="" method="post">
+    {% csrf_token %}
+    <input type="email" name="to_email" placeholder="to mail">
+    <input type="text" name="subject" placeholder="subject" required>
+    <textarea name="message" placeholder="message" id=""></textarea>
+    <button type="submit"> send mail</button>
+</form>

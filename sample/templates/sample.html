@@ -1,0 +1,10 @@
+<h2>students dtail</h2>
+<ul>
+    {% for s in name %}
+        <li>{{s.stud_id}}</li>
+        <li>{{s.name}}</li>
+        <li>{{s.age}}</li>
+        {% empty %}
+        <li>no students</li>
+    {% endfor %}
+</ul>

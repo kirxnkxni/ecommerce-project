@@ -1,0 +1,16 @@
+.modal-backdrop {
+  display: none !important;
+}
+
+/* Shrink modal size */
+#otpnotif .modal-content {
+  width: 250px;
+  padding: 10px;
+}
+#otpnotif {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  margin: 0;
+}
+
